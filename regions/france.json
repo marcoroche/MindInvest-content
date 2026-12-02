@@ -1,0 +1,118 @@
+{
+  "region": "FR",
+  "name": "France",
+  "currency": "EUR",
+  "status": "stable",
+  "schemaVersion": 1,
+  "savingsWrappers": [
+    "PEA",
+    "PEA-PME",
+    "Assurance vie",
+    "Compte-titres"
+  ],
+  "feeCapRules": {
+    "type": "percent",
+    "value": 0.5,
+    "note": "Plafond PEA loi PACTE"
+  },
+  "etfCatalogs": [
+    "euronext_amundi"
+  ],
+  "banks": [
+    {
+      "id": "hb_start",
+      "name": "Hello Bank! Start",
+      "minFee": 0,
+      "maxFeeCapPercent": 0.5,
+      "tiers": [
+        {
+          "maxAmount": 500,
+          "fixedFee": 1.75,
+          "percentageFee": 0
+        },
+        {
+          "maxAmount": 1200,
+          "fixedFee": 3.5,
+          "percentageFee": 0
+        },
+        {
+          "maxAmount": 3000,
+          "fixedFee": 8,
+          "percentageFee": 0
+        },
+        {
+          "maxAmount": null,
+          "fixedFee": 0,
+          "percentageFee": 0.0048
+        }
+      ],
+      "note": "Au-delà de 3 000 € : 0,48 % par ordre. Plafond PEA loi PACTE 0,5 %. Tarifs indicatifs — vérifiez la grille officielle."
+    },
+    {
+      "id": "hb_smart",
+      "name": "Hello Bank! Smart",
+      "minFee": 0,
+      "maxFeeCapPercent": 0.5,
+      "tiers": [
+        {
+          "maxAmount": null,
+          "fixedFee": 0,
+          "percentageFee": 0.005
+        }
+      ],
+      "note": "0,50 % par ordre, offre 100 % mobile. Plafond PEA loi PACTE 0,5 %. Tarifs indicatifs."
+    },
+    {
+      "id": "ft_starter",
+      "name": "Fortuneo Starter",
+      "minFee": 0,
+      "maxFeeCapPercent": 0.5,
+      "tiers": [
+        {
+          "maxAmount": 500,
+          "fixedFee": 0,
+          "percentageFee": 0
+        },
+        {
+          "maxAmount": null,
+          "fixedFee": 0,
+          "percentageFee": 0.0035
+        }
+      ],
+      "note": "Jusqu'à 500 € : ordres gratuits ; au-delà : 0,35 %. Plafond PEA loi PACTE 0,5 %. Tarifs indicatifs."
+    },
+    {
+      "id": "bourso_trading",
+      "name": "BoursoBank Trading",
+      "minFee": 0,
+      "maxFeeCapPercent": 0.5,
+      "tiers": [
+        {
+          "maxAmount": 500,
+          "fixedFee": 1.99,
+          "percentageFee": 0
+        },
+        {
+          "maxAmount": null,
+          "fixedFee": 0,
+          "percentageFee": 0.006
+        }
+      ],
+      "note": "Au-delà de 500 € : 0,60 % (plafonné à 0,5 % par la loi PACTE). Tarifs indicatifs."
+    },
+    {
+      "id": "bourse_direct",
+      "name": "Bourse Direct",
+      "minFee": 0,
+      "maxFeeCapPercent": null,
+      "tiers": [
+        {
+          "maxAmount": null,
+          "fixedFee": 0,
+          "percentageFee": 0.005
+        }
+      ],
+      "note": "0,50 % par ordre, sans minimum. Tarifs indicatifs — vérifiez la grille officielle."
+    }
+  ]
+}

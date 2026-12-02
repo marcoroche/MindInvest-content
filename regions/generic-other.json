@@ -1,0 +1,73 @@
+{
+  "region": "XX",
+  "name": "Autre",
+  "currency": "EUR",
+  "status": "beta",
+  "schemaVersion": 1,
+  "savingsWrappers": [],
+  "feeCapRules": {
+    "type": "none"
+  },
+  "etfCatalogs": [
+    "euronext_amundi",
+    "xetra_ishares"
+  ],
+  "banks": [
+    {
+      "id": "trade_republic",
+      "name": "Trade Republic",
+      "minFee": 0,
+      "maxFeeCapPercent": null,
+      "tiers": [
+        {
+          "maxAmount": null,
+          "fixedFee": 1,
+          "percentageFee": 0
+        }
+      ],
+      "note": "1 € par ordre ; plans d investissement automatiques gratuits. Disponible dans la plupart des pays UE. Tarifs indicatifs."
+    },
+    {
+      "id": "scalable_capital",
+      "name": "Scalable Capital",
+      "minFee": 0,
+      "maxFeeCapPercent": null,
+      "tiers": [
+        {
+          "maxAmount": null,
+          "fixedFee": 0.99,
+          "percentageFee": 0
+        }
+      ],
+      "note": "0,99 € par ordre (Free Broker) ; plans d épargne ETF gratuits. Tarifs indicatifs."
+    },
+    {
+      "id": "xtb",
+      "name": "XTB",
+      "minFee": 0,
+      "maxFeeCapPercent": null,
+      "tiers": [
+        {
+          "maxAmount": null,
+          "fixedFee": 0,
+          "percentageFee": 0
+        }
+      ],
+      "note": "Commissions 0 € jusqu à 100 000 € de volume mensuel. Tarifs indicatifs — vérifiez la grille officielle."
+    },
+    {
+      "id": "interactive_brokers",
+      "name": "Interactive Brokers",
+      "minFee": 1,
+      "maxFeeCapPercent": null,
+      "tiers": [
+        {
+          "maxAmount": null,
+          "fixedFee": 1,
+          "percentageFee": 0
+        }
+      ],
+      "note": "Tarification fixe : environ 1 € (ou 1 $) par ordre selon la place. Tarifs indicatifs — vérifiez la grille officielle."
+    }
+  ]
+}
