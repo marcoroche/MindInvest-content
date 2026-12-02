@@ -1,0 +1,62 @@
+{
+  "region": "JP",
+  "name": "Japon",
+  "currency": "JPY",
+  "status": "beta",
+  "schemaVersion": 1,
+  "savingsWrappers": [
+    "新NISA つみたて投資",
+    "新NISA 成長投資枠",
+    "特定口座"
+  ],
+  "feeCapRules": {
+    "type": "none"
+  },
+  "etfCatalogs": [
+    "tyo_core_etfs"
+  ],
+  "banks": [
+    {
+      "id": "sbi_securities",
+      "name": "SBI Securities",
+      "minFee": 0,
+      "maxFeeCapPercent": null,
+      "tiers": [
+        {
+          "maxAmount": null,
+          "fixedFee": 0,
+          "percentageFee": 0
+        }
+      ],
+      "note": "Commission 0 ¥ sur les ETF domestiques principaux ; plans つみたて gratuits. Tarifs indicatifs — vérifiez la grille officielle."
+    },
+    {
+      "id": "rakuten_securities",
+      "name": "Rakuten Securities",
+      "minFee": 0,
+      "maxFeeCapPercent": null,
+      "tiers": [
+        {
+          "maxAmount": null,
+          "fixedFee": 0,
+          "percentageFee": 0
+        }
+      ],
+      "note": "Commission 0 ¥ sur une large sélection d ETF domestiques ; plans つみたて gratuits. Tarifs indicatifs — vérifiez la grille officielle."
+    },
+    {
+      "id": "monex",
+      "name": "Monex",
+      "minFee": 55,
+      "maxFeeCapPercent": null,
+      "tiers": [
+        {
+          "maxAmount": null,
+          "fixedFee": 55,
+          "percentageFee": 0
+        }
+      ],
+      "note": "55 ¥ par ordre sur les ETF domestiques. Tarifs indicatifs — vérifiez la grille officielle."
+    }
+  ]
+}

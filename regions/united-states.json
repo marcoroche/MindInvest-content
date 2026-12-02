@@ -1,0 +1,77 @@
+{
+  "region": "US",
+  "name": "États-Unis",
+  "currency": "USD",
+  "status": "beta",
+  "schemaVersion": 1,
+  "savingsWrappers": [
+    "401k",
+    "IRA",
+    "Roth IRA",
+    "Taxable brokerage"
+  ],
+  "feeCapRules": {
+    "type": "none"
+  },
+  "etfCatalogs": [
+    "us_core_etfs"
+  ],
+  "banks": [
+    {
+      "id": "fidelity",
+      "name": "Fidelity",
+      "minFee": 0,
+      "maxFeeCapPercent": null,
+      "tiers": [
+        {
+          "maxAmount": null,
+          "fixedFee": 0,
+          "percentageFee": 0
+        }
+      ],
+      "note": "Commission 0 $ sur les ETF en ligne ; frais réglementaires négligeables. Tarifs indicatifs — vérifiez la grille officielle."
+    },
+    {
+      "id": "charles_schwab",
+      "name": "Charles Schwab",
+      "minFee": 0,
+      "maxFeeCapPercent": null,
+      "tiers": [
+        {
+          "maxAmount": null,
+          "fixedFee": 0,
+          "percentageFee": 0
+        }
+      ],
+      "note": "Commission 0 $ sur les ETF en ligne. Tarifs indicatifs — vérifiez la grille officielle."
+    },
+    {
+      "id": "vanguard",
+      "name": "Vanguard",
+      "minFee": 0,
+      "maxFeeCapPercent": null,
+      "tiers": [
+        {
+          "maxAmount": null,
+          "fixedFee": 0,
+          "percentageFee": 0
+        }
+      ],
+      "note": "Commission 0 $ sur les ETF en ligne. Tarifs indicatifs — vérifiez la grille officielle."
+    },
+    {
+      "id": "robinhood",
+      "name": "Robinhood",
+      "minFee": 0,
+      "maxFeeCapPercent": null,
+      "tiers": [
+        {
+          "maxAmount": null,
+          "fixedFee": 0,
+          "percentageFee": 0
+        }
+      ],
+      "note": "Commission 0 $ ; éventuels frais réglementaires à la vente. Tarifs indicatifs — vérifiez la grille officielle."
+    }
+  ]
+}
