@@ -1,0 +1,336 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-07",
+  "regions": [
+    {
+      "region": "FR",
+      "name": "France",
+      "currency": "EUR",
+      "status": "stable",
+      "schemaVersion": 1,
+      "savingsWrappers": [
+        "PEA",
+        "PEA-PME",
+        "Assurance vie",
+        "Compte-titres"
+      ],
+      "feeCapRules": {
+        "type": "percent",
+        "value": 0.5,
+        "note": "Plafond PEA loi PACTE"
+      },
+      "etfCatalogs": [
+        "euronext_amundi"
+      ],
+      "banks": [
+        {
+          "id": "hb_start",
+          "name": "Hello Bank! Start",
+          "minFee": 0,
+          "maxFeeCapPercent": 0.5,
+          "tiers": [
+            {
+              "maxAmount": 500,
+              "fixedFee": 1.75,
+              "percentageFee": 0
+            },
+            {
+              "maxAmount": 1200,
+              "fixedFee": 3.5,
+              "percentageFee": 0
+            },
+            {
+              "maxAmount": 3000,
+              "fixedFee": 8,
+              "percentageFee": 0
+            },
+            {
+              "maxAmount": null,
+              "fixedFee": 0,
+              "percentageFee": 0.0048
+            }
+          ],
+          "note": "Au-delà de 3 000 € : 0,48 % par ordre. Plafond PEA loi PACTE 0,5 %. Tarifs indicatifs — vérifiez la grille officielle."
+        },
+        {
+          "id": "hb_smart",
+          "name": "Hello Bank! Smart",
+          "minFee": 0,
+          "maxFeeCapPercent": 0.5,
+          "tiers": [
+            {
+              "maxAmount": null,
+              "fixedFee": 0,
+              "percentageFee": 0.005
+            }
+          ],
+          "note": "0,50 % par ordre, offre 100 % mobile. Plafond PEA loi PACTE 0,5 %. Tarifs indicatifs."
+        },
+        {
+          "id": "ft_starter",
+          "name": "Fortuneo Starter",
+          "minFee": 0,
+          "maxFeeCapPercent": 0.5,
+          "tiers": [
+            {
+              "maxAmount": 500,
+              "fixedFee": 0,
+              "percentageFee": 0
+            },
+            {
+              "maxAmount": null,
+              "fixedFee": 0,
+              "percentageFee": 0.0035
+            }
+          ],
+          "note": "Jusqu'à 500 € : ordres gratuits ; au-delà : 0,35 %. Plafond PEA loi PACTE 0,5 %. Tarifs indicatifs."
+        },
+        {
+          "id": "bourso_trading",
+          "name": "BoursoBank Trading",
+          "minFee": 0,
+          "maxFeeCapPercent": 0.5,
+          "tiers": [
+            {
+              "maxAmount": 500,
+              "fixedFee": 1.99,
+              "percentageFee": 0
+            },
+            {
+              "maxAmount": null,
+              "fixedFee": 0,
+              "percentageFee": 0.006
+            }
+          ],
+          "note": "Au-delà de 500 € : 0,60 % (plafonné à 0,5 % par la loi PACTE). Tarifs indicatifs."
+        },
+        {
+          "id": "bourse_direct",
+          "name": "Bourse Direct",
+          "minFee": 0,
+          "maxFeeCapPercent": null,
+          "tiers": [
+            {
+              "maxAmount": null,
+              "fixedFee": 0,
+              "percentageFee": 0.005
+            }
+          ],
+          "note": "0,50 % par ordre, sans minimum. Tarifs indicatifs — vérifiez la grille officielle."
+        }
+      ]
+    },
+    {
+      "region": "US",
+      "name": "États-Unis",
+      "currency": "USD",
+      "status": "beta",
+      "schemaVersion": 1,
+      "savingsWrappers": [
+        "401k",
+        "IRA",
+        "Roth IRA",
+        "Taxable brokerage"
+      ],
+      "feeCapRules": {
+        "type": "none"
+      },
+      "etfCatalogs": [
+        "us_core_etfs"
+      ],
+      "banks": [
+        {
+          "id": "fidelity",
+          "name": "Fidelity",
+          "minFee": 0,
+          "maxFeeCapPercent": null,
+          "tiers": [
+            {
+              "maxAmount": null,
+              "fixedFee": 0,
+              "percentageFee": 0
+            }
+          ],
+          "note": "Commission 0 $ sur les ETF en ligne ; frais réglementaires négligeables. Tarifs indicatifs — vérifiez la grille officielle."
+        },
+        {
+          "id": "charles_schwab",
+          "name": "Charles Schwab",
+          "minFee": 0,
+          "maxFeeCapPercent": null,
+          "tiers": [
+            {
+              "maxAmount": null,
+              "fixedFee": 0,
+              "percentageFee": 0
+            }
+          ],
+          "note": "Commission 0 $ sur les ETF en ligne. Tarifs indicatifs — vérifiez la grille officielle."
+        },
+        {
+          "id": "vanguard",
+          "name": "Vanguard",
+          "minFee": 0,
+          "maxFeeCapPercent": null,
+          "tiers": [
+            {
+              "maxAmount": null,
+              "fixedFee": 0,
+              "percentageFee": 0
+            }
+          ],
+          "note": "Commission 0 $ sur les ETF en ligne. Tarifs indicatifs — vérifiez la grille officielle."
+        },
+        {
+          "id": "robinhood",
+          "name": "Robinhood",
+          "minFee": 0,
+          "maxFeeCapPercent": null,
+          "tiers": [
+            {
+              "maxAmount": null,
+              "fixedFee": 0,
+              "percentageFee": 0
+            }
+          ],
+          "note": "Commission 0 $ ; éventuels frais réglementaires à la vente. Tarifs indicatifs — vérifiez la grille officielle."
+        }
+      ]
+    },
+    {
+      "region": "JP",
+      "name": "Japon",
+      "currency": "JPY",
+      "status": "beta",
+      "schemaVersion": 1,
+      "savingsWrappers": [
+        "新NISA つみたて投資",
+        "新NISA 成長投資枠",
+        "特定口座"
+      ],
+      "feeCapRules": {
+        "type": "none"
+      },
+      "etfCatalogs": [
+        "tyo_core_etfs"
+      ],
+      "banks": [
+        {
+          "id": "sbi_securities",
+          "name": "SBI Securities",
+          "minFee": 0,
+          "maxFeeCapPercent": null,
+          "tiers": [
+            {
+              "maxAmount": null,
+              "fixedFee": 0,
+              "percentageFee": 0
+            }
+          ],
+          "note": "Commission 0 ¥ sur les ETF domestiques principaux ; plans つみたて gratuits. Tarifs indicatifs — vérifiez la grille officielle."
+        },
+        {
+          "id": "rakuten_securities",
+          "name": "Rakuten Securities",
+          "minFee": 0,
+          "maxFeeCapPercent": null,
+          "tiers": [
+            {
+              "maxAmount": null,
+              "fixedFee": 0,
+              "percentageFee": 0
+            }
+          ],
+          "note": "Commission 0 ¥ sur une large sélection d ETF domestiques ; plans つみたて gratuits. Tarifs indicatifs — vérifiez la grille officielle."
+        },
+        {
+          "id": "monex",
+          "name": "Monex",
+          "minFee": 55,
+          "maxFeeCapPercent": null,
+          "tiers": [
+            {
+              "maxAmount": null,
+              "fixedFee": 55,
+              "percentageFee": 0
+            }
+          ],
+          "note": "55 ¥ par ordre sur les ETF domestiques. Tarifs indicatifs — vérifiez la grille officielle."
+        }
+      ]
+    },
+    {
+      "region": "XX",
+      "name": "Autre",
+      "currency": "EUR",
+      "status": "beta",
+      "schemaVersion": 1,
+      "savingsWrappers": [],
+      "feeCapRules": {
+        "type": "none"
+      },
+      "etfCatalogs": [
+        "euronext_amundi",
+        "xetra_ishares"
+      ],
+      "banks": [
+        {
+          "id": "trade_republic",
+          "name": "Trade Republic",
+          "minFee": 0,
+          "maxFeeCapPercent": null,
+          "tiers": [
+            {
+              "maxAmount": null,
+              "fixedFee": 1,
+              "percentageFee": 0
+            }
+          ],
+          "note": "1 € par ordre ; plans d investissement automatiques gratuits. Disponible dans la plupart des pays UE. Tarifs indicatifs."
+        },
+        {
+          "id": "scalable_capital",
+          "name": "Scalable Capital",
+          "minFee": 0,
+          "maxFeeCapPercent": null,
+          "tiers": [
+            {
+              "maxAmount": null,
+              "fixedFee": 0.99,
+              "percentageFee": 0
+            }
+          ],
+          "note": "0,99 € par ordre (Free Broker) ; plans d épargne ETF gratuits. Tarifs indicatifs."
+        },
+        {
+          "id": "xtb",
+          "name": "XTB",
+          "minFee": 0,
+          "maxFeeCapPercent": null,
+          "tiers": [
+            {
+              "maxAmount": null,
+              "fixedFee": 0,
+              "percentageFee": 0
+            }
+          ],
+          "note": "Commissions 0 € jusqu à 100 000 € de volume mensuel. Tarifs indicatifs — vérifiez la grille officielle."
+        },
+        {
+          "id": "interactive_brokers",
+          "name": "Interactive Brokers",
+          "minFee": 1,
+          "maxFeeCapPercent": null,
+          "tiers": [
+            {
+              "maxAmount": null,
+              "fixedFee": 1,
+              "percentageFee": 0
+            }
+          ],
+          "note": "Tarification fixe : environ 1 € (ou 1 $) par ordre selon la place. Tarifs indicatifs — vérifiez la grille officielle."
+        }
+      ]
+    }
+  ]
+}
