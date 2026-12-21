@@ -2,7 +2,7 @@
   "region": "XX",
   "name": "Autre",
   "currency": "EUR",
-  "status": "beta",
+  "status": "stable",
   "schemaVersion": 1,
   "savingsWrappers": [],
   "feeCapRules": {

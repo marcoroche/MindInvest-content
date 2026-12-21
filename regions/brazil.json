@@ -1,0 +1,44 @@
+{
+  "region": "BR",
+  "name": "Brésil",
+  "currency": "BRL",
+  "status": "stable",
+  "schemaVersion": 1,
+  "savingsWrappers": [
+    "Previdência privada"
+  ],
+  "feeCapRules": {
+    "type": "none"
+  },
+  "etfCatalogs": [],
+  "banks": [
+    {
+      "id": "clear",
+      "name": "Clear Corretora",
+      "minFee": 0,
+      "maxFeeCapPercent": null,
+      "tiers": [
+        {
+          "maxAmount": null,
+          "fixedFee": 0,
+          "percentageFee": 0
+        }
+      ],
+      "note": "Commission 0 R$ ; frais B3 à prévoir. Tarifs indicatifs — vérifiez la grille officielle."
+    },
+    {
+      "id": "xp_inc",
+      "name": "XP Inc.",
+      "minFee": 0,
+      "maxFeeCapPercent": null,
+      "tiers": [
+        {
+          "maxAmount": null,
+          "fixedFee": 0,
+          "percentageFee": 0.005
+        }
+      ],
+      "note": "Environ 0,5 % par ordre selon l'offre. Tarifs indicatifs — vérifiez la grille officielle."
+    }
+  ]
+}

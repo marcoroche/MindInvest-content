@@ -1,0 +1,56 @@
+{
+  "region": "IT",
+  "name": "Italie",
+  "currency": "EUR",
+  "status": "stable",
+  "schemaVersion": 1,
+  "savingsWrappers": [],
+  "feeCapRules": {
+    "type": "none"
+  },
+  "etfCatalogs": [],
+  "banks": [
+    {
+      "id": "xtb_it",
+      "name": "XTB",
+      "minFee": 0,
+      "maxFeeCapPercent": null,
+      "tiers": [
+        {
+          "maxAmount": null,
+          "fixedFee": 0,
+          "percentageFee": 0
+        }
+      ],
+      "note": "Commissions 0 € jusqu'à 100 000 € de volume mensuel. Tarifs indicatifs — vérifiez la grille officielle."
+    },
+    {
+      "id": "fineco",
+      "name": "Fineco",
+      "minFee": 0,
+      "maxFeeCapPercent": null,
+      "tiers": [
+        {
+          "maxAmount": null,
+          "fixedFee": 2.95,
+          "percentageFee": 0
+        }
+      ],
+      "note": "2,95 € par ordre ETF. Tarifs indicatifs — vérifiez la grille officielle."
+    },
+    {
+      "id": "directa",
+      "name": "Directa",
+      "minFee": 0,
+      "maxFeeCapPercent": null,
+      "tiers": [
+        {
+          "maxAmount": null,
+          "fixedFee": 3.95,
+          "percentageFee": 0
+        }
+      ],
+      "note": "3,95 € par ordre ETF. Tarifs indicatifs — vérifiez la grille officielle."
+    }
+  ]
+}

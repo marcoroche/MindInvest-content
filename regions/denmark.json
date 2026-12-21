@@ -1,0 +1,44 @@
+{
+  "region": "DK",
+  "name": "Danemark",
+  "currency": "DKK",
+  "status": "stable",
+  "schemaVersion": 1,
+  "savingsWrappers": [
+    "Aktiesparekonto"
+  ],
+  "feeCapRules": {
+    "type": "none"
+  },
+  "etfCatalogs": [],
+  "banks": [
+    {
+      "id": "nordnet_dk",
+      "name": "Nordnet",
+      "minFee": 50,
+      "maxFeeCapPercent": null,
+      "tiers": [
+        {
+          "maxAmount": null,
+          "fixedFee": 0,
+          "percentageFee": 0.0015
+        }
+      ],
+      "note": "0,15 % par ordre, minimum 50 DKK. Tarifs indicatifs — vérifiez la grille officielle."
+    },
+    {
+      "id": "saxo_dk",
+      "name": "Saxo Bank",
+      "minFee": 25,
+      "maxFeeCapPercent": null,
+      "tiers": [
+        {
+          "maxAmount": null,
+          "fixedFee": 0,
+          "percentageFee": 0.0008
+        }
+      ],
+      "note": "Environ 0,08 % par ordre, minimum 25 DKK. Tarifs indicatifs — vérifiez la grille officielle."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "region": "PT",
+  "name": "Portugal",
+  "currency": "EUR",
+  "status": "stable",
+  "schemaVersion": 1,
+  "savingsWrappers": [
+    "PPR"
+  ],
+  "feeCapRules": {
+    "type": "none"
+  },
+  "etfCatalogs": [],
+  "banks": [
+    {
+      "id": "xtb_pt",
+      "name": "XTB",
+      "minFee": 0,
+      "maxFeeCapPercent": null,
+      "tiers": [
+        {
+          "maxAmount": null,
+          "fixedFee": 0,
+          "percentageFee": 0
+        }
+      ],
+      "note": "Commissions 0 € jusqu'à 100 000 € de volume mensuel. Tarifs indicatifs — vérifiez la grille officielle."
+    },
+    {
+      "id": "degiro_pt",
+      "name": "DEGIRO",
+      "minFee": 0,
+      "maxFeeCapPercent": null,
+      "tiers": [
+        {
+          "maxAmount": null,
+          "fixedFee": 1,
+          "percentageFee": 0
+        }
+      ],
+      "note": "1 € par ordre ; sélection d'ETF « core » sans commission. Tarifs indicatifs."
+    },
+    {
+      "id": "best_bank",
+      "name": "Banco Best",
+      "minFee": 0,
+      "maxFeeCapPercent": null,
+      "tiers": [
+        {
+          "maxAmount": null,
+          "fixedFee": 2.5,
+          "percentageFee": 0
+        }
+      ],
+      "note": "Environ 2,50 € par ordre ETF. Tarifs indicatifs — vérifiez la grille officielle."
+    }
+  ]
+}
