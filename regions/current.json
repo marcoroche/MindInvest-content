@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "generatedAt": "2026-12-07",
+  "version": 2,
+  "generatedAt": "2026-12-21",
   "regions": [
     {
       "region": "FR",
@@ -124,7 +124,7 @@
       "region": "US",
       "name": "États-Unis",
       "currency": "USD",
-      "status": "beta",
+      "status": "stable",
       "schemaVersion": 1,
       "savingsWrappers": [
         "401k",
@@ -201,7 +201,7 @@
       "region": "JP",
       "name": "Japon",
       "currency": "JPY",
-      "status": "beta",
+      "status": "stable",
       "schemaVersion": 1,
       "savingsWrappers": [
         "新NISA つみたて投資",
@@ -260,10 +260,632 @@
       ]
     },
     {
+      "region": "KR",
+      "name": "Corée du Sud",
+      "currency": "KRW",
+      "status": "stable",
+      "schemaVersion": 1,
+      "savingsWrappers": [
+        "연금저축계좌",
+        "ISA"
+      ],
+      "feeCapRules": {
+        "type": "none"
+      },
+      "etfCatalogs": [],
+      "banks": [
+        {
+          "id": "kiwoom",
+          "name": "Kiwoom Securities",
+          "minFee": 0,
+          "maxFeeCapPercent": null,
+          "tiers": [
+            {
+              "maxAmount": null,
+              "fixedFee": 0,
+              "percentageFee": 0.0009
+            }
+          ],
+          "note": "Environ 0,09 % par ordre en ligne. Tarifs indicatifs — vérifiez la grille officielle."
+        },
+        {
+          "id": "mirae_asset",
+          "name": "Mirae Asset",
+          "minFee": 0,
+          "maxFeeCapPercent": null,
+          "tiers": [
+            {
+              "maxAmount": null,
+              "fixedFee": 0,
+              "percentageFee": 0.0009
+            }
+          ],
+          "note": "Environ 0,09 % par ordre en ligne. Tarifs indicatifs — vérifiez la grille officielle."
+        },
+        {
+          "id": "korea_investment",
+          "name": "Korea Investment & Securities",
+          "minFee": 0,
+          "maxFeeCapPercent": null,
+          "tiers": [
+            {
+              "maxAmount": null,
+              "fixedFee": 0,
+              "percentageFee": 0.0009
+            }
+          ],
+          "note": "Environ 0,09 % par ordre en ligne. Tarifs indicatifs — vérifiez la grille officielle."
+        }
+      ]
+    },
+    {
+      "region": "GB",
+      "name": "Royaume-Uni",
+      "currency": "GBP",
+      "status": "stable",
+      "schemaVersion": 1,
+      "savingsWrappers": [
+        "ISA",
+        "SIPP"
+      ],
+      "feeCapRules": {
+        "type": "none"
+      },
+      "etfCatalogs": [],
+      "banks": [
+        {
+          "id": "trading212",
+          "name": "Trading 212",
+          "minFee": 0,
+          "maxFeeCapPercent": null,
+          "tiers": [
+            {
+              "maxAmount": null,
+              "fixedFee": 0,
+              "percentageFee": 0
+            }
+          ],
+          "note": "Commission 0 £ sur les ETF. Tarifs indicatifs — vérifiez la grille officielle."
+        },
+        {
+          "id": "freetrade",
+          "name": "Freetrade",
+          "minFee": 0,
+          "maxFeeCapPercent": null,
+          "tiers": [
+            {
+              "maxAmount": null,
+              "fixedFee": 1,
+              "percentageFee": 0
+            }
+          ],
+          "note": "1 £ par ordre (offre Standard) ; plan d'investissement automatique gratuit. Tarifs indicatifs."
+        },
+        {
+          "id": "aj_bell",
+          "name": "AJ Bell",
+          "minFee": 0,
+          "maxFeeCapPercent": null,
+          "tiers": [
+            {
+              "maxAmount": null,
+              "fixedFee": 9.95,
+              "percentageFee": 0
+            }
+          ],
+          "note": "9,95 £ par ordre. Tarifs indicatifs — vérifiez la grille officielle."
+        },
+        {
+          "id": "hargreaves_lansdown",
+          "name": "Hargreaves Lansdown",
+          "minFee": 0,
+          "maxFeeCapPercent": null,
+          "tiers": [
+            {
+              "maxAmount": null,
+              "fixedFee": 11.95,
+              "percentageFee": 0
+            }
+          ],
+          "note": "11,95 £ par ordre. Tarifs indicatifs — vérifiez la grille officielle."
+        }
+      ]
+    },
+    {
+      "region": "NL",
+      "name": "Pays-Bas",
+      "currency": "EUR",
+      "status": "stable",
+      "schemaVersion": 1,
+      "savingsWrappers": [],
+      "feeCapRules": {
+        "type": "none"
+      },
+      "etfCatalogs": [],
+      "banks": [
+        {
+          "id": "degiro",
+          "name": "DEGIRO",
+          "minFee": 0,
+          "maxFeeCapPercent": null,
+          "tiers": [
+            {
+              "maxAmount": null,
+              "fixedFee": 1,
+              "percentageFee": 0
+            }
+          ],
+          "note": "1 € par ordre ; sélection d'ETF « core » sans commission. Tarifs indicatifs."
+        },
+        {
+          "id": "bux",
+          "name": "BUX",
+          "minFee": 0,
+          "maxFeeCapPercent": null,
+          "tiers": [
+            {
+              "maxAmount": null,
+              "fixedFee": 2,
+              "percentageFee": 0
+            }
+          ],
+          "note": "2 € par ordre (jusqu'à une certaine capitalisation). Tarifs indicatifs — vérifiez la grille officielle."
+        },
+        {
+          "id": "abn_amro",
+          "name": "ABN AMRO",
+          "minFee": 0,
+          "maxFeeCapPercent": null,
+          "tiers": [
+            {
+              "maxAmount": null,
+              "fixedFee": 7.5,
+              "percentageFee": 0
+            }
+          ],
+          "note": "7,50 € par ordre en bourse européenne. Tarifs indicatifs — vérifiez la grille officielle."
+        }
+      ]
+    },
+    {
+      "region": "IT",
+      "name": "Italie",
+      "currency": "EUR",
+      "status": "stable",
+      "schemaVersion": 1,
+      "savingsWrappers": [],
+      "feeCapRules": {
+        "type": "none"
+      },
+      "etfCatalogs": [],
+      "banks": [
+        {
+          "id": "xtb_it",
+          "name": "XTB",
+          "minFee": 0,
+          "maxFeeCapPercent": null,
+          "tiers": [
+            {
+              "maxAmount": null,
+              "fixedFee": 0,
+              "percentageFee": 0
+            }
+          ],
+          "note": "Commissions 0 € jusqu'à 100 000 € de volume mensuel. Tarifs indicatifs — vérifiez la grille officielle."
+        },
+        {
+          "id": "fineco",
+          "name": "Fineco",
+          "minFee": 0,
+          "maxFeeCapPercent": null,
+          "tiers": [
+            {
+              "maxAmount": null,
+              "fixedFee": 2.95,
+              "percentageFee": 0
+            }
+          ],
+          "note": "2,95 € par ordre ETF. Tarifs indicatifs — vérifiez la grille officielle."
+        },
+        {
+          "id": "directa",
+          "name": "Directa",
+          "minFee": 0,
+          "maxFeeCapPercent": null,
+          "tiers": [
+            {
+              "maxAmount": null,
+              "fixedFee": 3.95,
+              "percentageFee": 0
+            }
+          ],
+          "note": "3,95 € par ordre ETF. Tarifs indicatifs — vérifiez la grille officielle."
+        }
+      ]
+    },
+    {
+      "region": "PT",
+      "name": "Portugal",
+      "currency": "EUR",
+      "status": "stable",
+      "schemaVersion": 1,
+      "savingsWrappers": [
+        "PPR"
+      ],
+      "feeCapRules": {
+        "type": "none"
+      },
+      "etfCatalogs": [],
+      "banks": [
+        {
+          "id": "xtb_pt",
+          "name": "XTB",
+          "minFee": 0,
+          "maxFeeCapPercent": null,
+          "tiers": [
+            {
+              "maxAmount": null,
+              "fixedFee": 0,
+              "percentageFee": 0
+            }
+          ],
+          "note": "Commissions 0 € jusqu'à 100 000 € de volume mensuel. Tarifs indicatifs — vérifiez la grille officielle."
+        },
+        {
+          "id": "degiro_pt",
+          "name": "DEGIRO",
+          "minFee": 0,
+          "maxFeeCapPercent": null,
+          "tiers": [
+            {
+              "maxAmount": null,
+              "fixedFee": 1,
+              "percentageFee": 0
+            }
+          ],
+          "note": "1 € par ordre ; sélection d'ETF « core » sans commission. Tarifs indicatifs."
+        },
+        {
+          "id": "best_bank",
+          "name": "Banco Best",
+          "minFee": 0,
+          "maxFeeCapPercent": null,
+          "tiers": [
+            {
+              "maxAmount": null,
+              "fixedFee": 2.5,
+              "percentageFee": 0
+            }
+          ],
+          "note": "Environ 2,50 € par ordre ETF. Tarifs indicatifs — vérifiez la grille officielle."
+        }
+      ]
+    },
+    {
+      "region": "BR",
+      "name": "Brésil",
+      "currency": "BRL",
+      "status": "stable",
+      "schemaVersion": 1,
+      "savingsWrappers": [
+        "Previdência privada"
+      ],
+      "feeCapRules": {
+        "type": "none"
+      },
+      "etfCatalogs": [],
+      "banks": [
+        {
+          "id": "clear",
+          "name": "Clear Corretora",
+          "minFee": 0,
+          "maxFeeCapPercent": null,
+          "tiers": [
+            {
+              "maxAmount": null,
+              "fixedFee": 0,
+              "percentageFee": 0
+            }
+          ],
+          "note": "Commission 0 R$ ; frais B3 à prévoir. Tarifs indicatifs — vérifiez la grille officielle."
+        },
+        {
+          "id": "xp_inc",
+          "name": "XP Inc.",
+          "minFee": 0,
+          "maxFeeCapPercent": null,
+          "tiers": [
+            {
+              "maxAmount": null,
+              "fixedFee": 0,
+              "percentageFee": 0.005
+            }
+          ],
+          "note": "Environ 0,5 % par ordre selon l'offre. Tarifs indicatifs — vérifiez la grille officielle."
+        }
+      ]
+    },
+    {
+      "region": "SE",
+      "name": "Suède",
+      "currency": "SEK",
+      "status": "stable",
+      "schemaVersion": 1,
+      "savingsWrappers": [
+        "ISK"
+      ],
+      "feeCapRules": {
+        "type": "none"
+      },
+      "etfCatalogs": [],
+      "banks": [
+        {
+          "id": "avanza",
+          "name": "Avanza",
+          "minFee": 0,
+          "maxFeeCapPercent": null,
+          "tiers": [
+            {
+              "maxAmount": null,
+              "fixedFee": 0,
+              "percentageFee": 0.0004
+            }
+          ],
+          "note": "0,039 % par ordre (minimum 39 SEK selon la place). Tarifs indicatifs — vérifiez la grille officielle."
+        },
+        {
+          "id": "nordnet_se",
+          "name": "Nordnet",
+          "minFee": 19,
+          "maxFeeCapPercent": null,
+          "tiers": [
+            {
+              "maxAmount": null,
+              "fixedFee": 0,
+              "percentageFee": 0.0015
+            }
+          ],
+          "note": "0,15 % par ordre, minimum 19 SEK. Tarifs indicatifs — vérifiez la grille officielle."
+        }
+      ]
+    },
+    {
+      "region": "DK",
+      "name": "Danemark",
+      "currency": "DKK",
+      "status": "stable",
+      "schemaVersion": 1,
+      "savingsWrappers": [
+        "Aktiesparekonto"
+      ],
+      "feeCapRules": {
+        "type": "none"
+      },
+      "etfCatalogs": [],
+      "banks": [
+        {
+          "id": "nordnet_dk",
+          "name": "Nordnet",
+          "minFee": 50,
+          "maxFeeCapPercent": null,
+          "tiers": [
+            {
+              "maxAmount": null,
+              "fixedFee": 0,
+              "percentageFee": 0.0015
+            }
+          ],
+          "note": "0,15 % par ordre, minimum 50 DKK. Tarifs indicatifs — vérifiez la grille officielle."
+        },
+        {
+          "id": "saxo_dk",
+          "name": "Saxo Bank",
+          "minFee": 25,
+          "maxFeeCapPercent": null,
+          "tiers": [
+            {
+              "maxAmount": null,
+              "fixedFee": 0,
+              "percentageFee": 0.0008
+            }
+          ],
+          "note": "Environ 0,08 % par ordre, minimum 25 DKK. Tarifs indicatifs — vérifiez la grille officielle."
+        }
+      ]
+    },
+    {
+      "region": "NO",
+      "name": "Norvège",
+      "currency": "NOK",
+      "status": "stable",
+      "schemaVersion": 1,
+      "savingsWrappers": [
+        "Aksjesparekonto (ASK)"
+      ],
+      "feeCapRules": {
+        "type": "none"
+      },
+      "etfCatalogs": [],
+      "banks": [
+        {
+          "id": "nordnet_no",
+          "name": "Nordnet",
+          "minFee": 49,
+          "maxFeeCapPercent": null,
+          "tiers": [
+            {
+              "maxAmount": null,
+              "fixedFee": 0,
+              "percentageFee": 0.0039
+            }
+          ],
+          "note": "0,39 % par ordre, minimum 49 NOK. Tarifs indicatifs — vérifiez la grille officielle."
+        },
+        {
+          "id": "dnb",
+          "name": "DNB",
+          "minFee": 75,
+          "maxFeeCapPercent": null,
+          "tiers": [
+            {
+              "maxAmount": null,
+              "fixedFee": 0,
+              "percentageFee": 0.005
+            }
+          ],
+          "note": "Environ 0,5 % par ordre, minimum 75 NOK. Tarifs indicatifs — vérifiez la grille officielle."
+        }
+      ]
+    },
+    {
+      "region": "DE",
+      "name": "Allemagne",
+      "currency": "EUR",
+      "status": "stable",
+      "schemaVersion": 1,
+      "savingsWrappers": [],
+      "feeCapRules": {
+        "type": "none"
+      },
+      "etfCatalogs": [
+        "xetra_ishares"
+      ],
+      "banks": [
+        {
+          "id": "trade_republic_de",
+          "name": "Trade Republic",
+          "minFee": 0,
+          "maxFeeCapPercent": null,
+          "tiers": [
+            {
+              "maxAmount": null,
+              "fixedFee": 1,
+              "percentageFee": 0
+            }
+          ],
+          "note": "1 € par ordre ; plans d'investissement automatiques (Sparpläne) gratuits. Tarifs indicatifs."
+        },
+        {
+          "id": "scalable_capital_de",
+          "name": "Scalable Capital",
+          "minFee": 0,
+          "maxFeeCapPercent": null,
+          "tiers": [
+            {
+              "maxAmount": null,
+              "fixedFee": 0.99,
+              "percentageFee": 0
+            }
+          ],
+          "note": "0,99 € par ordre (Free Broker) ; ETF-Sparpläne gratuits. Tarifs indicatifs."
+        },
+        {
+          "id": "ing_direktdepot",
+          "name": "ING — DirektDepot",
+          "minFee": 4.9,
+          "maxFeeCapPercent": null,
+          "maxFeeCapAmount": 69.9,
+          "tiers": [
+            {
+              "maxAmount": null,
+              "fixedFee": 0,
+              "percentageFee": 0.0025
+            }
+          ],
+          "note": "0,25 % par ordre, min 4,90 €, max 69,90 €. Tarifs indicatifs."
+        },
+        {
+          "id": "flatex_de",
+          "name": "flatex",
+          "minFee": 0,
+          "maxFeeCapPercent": null,
+          "tiers": [
+            {
+              "maxAmount": null,
+              "fixedFee": 5.9,
+              "percentageFee": 0
+            }
+          ],
+          "note": "Tarif de base par ordre en Bourse (Xetra / gettex). Tarifs indicatifs."
+        },
+        {
+          "id": "consorsbank",
+          "name": "Consorsbank",
+          "minFee": 4.9,
+          "maxFeeCapPercent": null,
+          "maxFeeCapAmount": 69.9,
+          "tiers": [
+            {
+              "maxAmount": null,
+              "fixedFee": 0,
+              "percentageFee": 0.0025
+            }
+          ],
+          "note": "0,25 % par ordre, min 4,90 €, max 69,90 € (Aktiendepot). Tarifs indicatifs."
+        }
+      ]
+    },
+    {
+      "region": "ES",
+      "name": "Espagne",
+      "currency": "EUR",
+      "status": "stable",
+      "schemaVersion": 1,
+      "savingsWrappers": [],
+      "feeCapRules": {
+        "type": "none"
+      },
+      "etfCatalogs": [],
+      "banks": [
+        {
+          "id": "xtb_es",
+          "name": "XTB",
+          "minFee": 0,
+          "maxFeeCapPercent": null,
+          "tiers": [
+            {
+              "maxAmount": null,
+              "fixedFee": 0,
+              "percentageFee": 0
+            }
+          ],
+          "note": "Commissions 0 € jusqu'à 100 000 € de volume mensuel. Tarifs indicatifs — vérifiez la grille officielle."
+        },
+        {
+          "id": "myinvestor",
+          "name": "MyInvestor",
+          "minFee": 0,
+          "maxFeeCapPercent": null,
+          "tiers": [
+            {
+              "maxAmount": null,
+              "fixedFee": 0,
+              "percentageFee": 0.0015
+            }
+          ],
+          "note": "Environ 0,15 % par ordre ETF. Tarifs indicatifs — vérifiez la grille officielle."
+        },
+        {
+          "id": "renta4",
+          "name": "Renta 4",
+          "minFee": 9,
+          "maxFeeCapPercent": null,
+          "tiers": [
+            {
+              "maxAmount": null,
+              "fixedFee": 0,
+              "percentageFee": 0.0025
+            }
+          ],
+          "note": "Environ 0,25 % par ordre, minimum 9 €. Tarifs indicatifs — vérifiez la grille officielle."
+        }
+      ]
+    },
+    {
       "region": "XX",
       "name": "Autre",
       "currency": "EUR",
-      "status": "beta",
+      "status": "stable",
       "schemaVersion": 1,
       "savingsWrappers": [],
       "feeCapRules": {
