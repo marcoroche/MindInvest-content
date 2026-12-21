@@ -1,0 +1,73 @@
+{
+  "region": "GB",
+  "name": "Royaume-Uni",
+  "currency": "GBP",
+  "status": "stable",
+  "schemaVersion": 1,
+  "savingsWrappers": [
+    "ISA",
+    "SIPP"
+  ],
+  "feeCapRules": {
+    "type": "none"
+  },
+  "etfCatalogs": [],
+  "banks": [
+    {
+      "id": "trading212",
+      "name": "Trading 212",
+      "minFee": 0,
+      "maxFeeCapPercent": null,
+      "tiers": [
+        {
+          "maxAmount": null,
+          "fixedFee": 0,
+          "percentageFee": 0
+        }
+      ],
+      "note": "Commission 0 £ sur les ETF. Tarifs indicatifs — vérifiez la grille officielle."
+    },
+    {
+      "id": "freetrade",
+      "name": "Freetrade",
+      "minFee": 0,
+      "maxFeeCapPercent": null,
+      "tiers": [
+        {
+          "maxAmount": null,
+          "fixedFee": 1,
+          "percentageFee": 0
+        }
+      ],
+      "note": "1 £ par ordre (offre Standard) ; plan d'investissement automatique gratuit. Tarifs indicatifs."
+    },
+    {
+      "id": "aj_bell",
+      "name": "AJ Bell",
+      "minFee": 0,
+      "maxFeeCapPercent": null,
+      "tiers": [
+        {
+          "maxAmount": null,
+          "fixedFee": 9.95,
+          "percentageFee": 0
+        }
+      ],
+      "note": "9,95 £ par ordre. Tarifs indicatifs — vérifiez la grille officielle."
+    },
+    {
+      "id": "hargreaves_lansdown",
+      "name": "Hargreaves Lansdown",
+      "minFee": 0,
+      "maxFeeCapPercent": null,
+      "tiers": [
+        {
+          "maxAmount": null,
+          "fixedFee": 11.95,
+          "percentageFee": 0
+        }
+      ],
+      "note": "11,95 £ par ordre. Tarifs indicatifs — vérifiez la grille officielle."
+    }
+  ]
+}

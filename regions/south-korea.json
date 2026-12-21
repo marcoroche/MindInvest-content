@@ -1,0 +1,59 @@
+{
+  "region": "KR",
+  "name": "Corée du Sud",
+  "currency": "KRW",
+  "status": "stable",
+  "schemaVersion": 1,
+  "savingsWrappers": [
+    "연금저축계좌",
+    "ISA"
+  ],
+  "feeCapRules": {
+    "type": "none"
+  },
+  "etfCatalogs": [],
+  "banks": [
+    {
+      "id": "kiwoom",
+      "name": "Kiwoom Securities",
+      "minFee": 0,
+      "maxFeeCapPercent": null,
+      "tiers": [
+        {
+          "maxAmount": null,
+          "fixedFee": 0,
+          "percentageFee": 0.0009
+        }
+      ],
+      "note": "Environ 0,09 % par ordre en ligne. Tarifs indicatifs — vérifiez la grille officielle."
+    },
+    {
+      "id": "mirae_asset",
+      "name": "Mirae Asset",
+      "minFee": 0,
+      "maxFeeCapPercent": null,
+      "tiers": [
+        {
+          "maxAmount": null,
+          "fixedFee": 0,
+          "percentageFee": 0.0009
+        }
+      ],
+      "note": "Environ 0,09 % par ordre en ligne. Tarifs indicatifs — vérifiez la grille officielle."
+    },
+    {
+      "id": "korea_investment",
+      "name": "Korea Investment & Securities",
+      "minFee": 0,
+      "maxFeeCapPercent": null,
+      "tiers": [
+        {
+          "maxAmount": null,
+          "fixedFee": 0,
+          "percentageFee": 0.0009
+        }
+      ],
+      "note": "Environ 0,09 % par ordre en ligne. Tarifs indicatifs — vérifiez la grille officielle."
+    }
+  ]
+}

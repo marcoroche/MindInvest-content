@@ -1,0 +1,44 @@
+{
+  "region": "SE",
+  "name": "Suède",
+  "currency": "SEK",
+  "status": "stable",
+  "schemaVersion": 1,
+  "savingsWrappers": [
+    "ISK"
+  ],
+  "feeCapRules": {
+    "type": "none"
+  },
+  "etfCatalogs": [],
+  "banks": [
+    {
+      "id": "avanza",
+      "name": "Avanza",
+      "minFee": 0,
+      "maxFeeCapPercent": null,
+      "tiers": [
+        {
+          "maxAmount": null,
+          "fixedFee": 0,
+          "percentageFee": 0.0004
+        }
+      ],
+      "note": "0,039 % par ordre (minimum 39 SEK selon la place). Tarifs indicatifs — vérifiez la grille officielle."
+    },
+    {
+      "id": "nordnet_se",
+      "name": "Nordnet",
+      "minFee": 19,
+      "maxFeeCapPercent": null,
+      "tiers": [
+        {
+          "maxAmount": null,
+          "fixedFee": 0,
+          "percentageFee": 0.0015
+        }
+      ],
+      "note": "0,15 % par ordre, minimum 19 SEK. Tarifs indicatifs — vérifiez la grille officielle."
+    }
+  ]
+}

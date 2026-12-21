@@ -2,7 +2,7 @@
   "region": "US",
   "name": "États-Unis",
   "currency": "USD",
-  "status": "beta",
+  "status": "stable",
   "schemaVersion": 1,
   "savingsWrappers": [
     "401k",

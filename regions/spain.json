@@ -1,0 +1,56 @@
+{
+  "region": "ES",
+  "name": "Espagne",
+  "currency": "EUR",
+  "status": "stable",
+  "schemaVersion": 1,
+  "savingsWrappers": [],
+  "feeCapRules": {
+    "type": "none"
+  },
+  "etfCatalogs": [],
+  "banks": [
+    {
+      "id": "xtb_es",
+      "name": "XTB",
+      "minFee": 0,
+      "maxFeeCapPercent": null,
+      "tiers": [
+        {
+          "maxAmount": null,
+          "fixedFee": 0,
+          "percentageFee": 0
+        }
+      ],
+      "note": "Commissions 0 € jusqu'à 100 000 € de volume mensuel. Tarifs indicatifs — vérifiez la grille officielle."
+    },
+    {
+      "id": "myinvestor",
+      "name": "MyInvestor",
+      "minFee": 0,
+      "maxFeeCapPercent": null,
+      "tiers": [
+        {
+          "maxAmount": null,
+          "fixedFee": 0,
+          "percentageFee": 0.0015
+        }
+      ],
+      "note": "Environ 0,15 % par ordre ETF. Tarifs indicatifs — vérifiez la grille officielle."
+    },
+    {
+      "id": "renta4",
+      "name": "Renta 4",
+      "minFee": 9,
+      "maxFeeCapPercent": null,
+      "tiers": [
+        {
+          "maxAmount": null,
+          "fixedFee": 0,
+          "percentageFee": 0.0025
+        }
+      ],
+      "note": "Environ 0,25 % par ordre, minimum 9 €. Tarifs indicatifs — vérifiez la grille officielle."
+    }
+  ]
+}

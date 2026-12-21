@@ -1,0 +1,44 @@
+{
+  "region": "NO",
+  "name": "Norvège",
+  "currency": "NOK",
+  "status": "stable",
+  "schemaVersion": 1,
+  "savingsWrappers": [
+    "Aksjesparekonto (ASK)"
+  ],
+  "feeCapRules": {
+    "type": "none"
+  },
+  "etfCatalogs": [],
+  "banks": [
+    {
+      "id": "nordnet_no",
+      "name": "Nordnet",
+      "minFee": 49,
+      "maxFeeCapPercent": null,
+      "tiers": [
+        {
+          "maxAmount": null,
+          "fixedFee": 0,
+          "percentageFee": 0.0039
+        }
+      ],
+      "note": "0,39 % par ordre, minimum 49 NOK. Tarifs indicatifs — vérifiez la grille officielle."
+    },
+    {
+      "id": "dnb",
+      "name": "DNB",
+      "minFee": 75,
+      "maxFeeCapPercent": null,
+      "tiers": [
+        {
+          "maxAmount": null,
+          "fixedFee": 0,
+          "percentageFee": 0.005
+        }
+      ],
+      "note": "Environ 0,5 % par ordre, minimum 75 NOK. Tarifs indicatifs — vérifiez la grille officielle."
+    }
+  ]
+}

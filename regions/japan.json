@@ -2,7 +2,7 @@
   "region": "JP",
   "name": "Japon",
   "currency": "JPY",
-  "status": "beta",
+  "status": "stable",
   "schemaVersion": 1,
   "savingsWrappers": [
     "新NISA つみたて投資",

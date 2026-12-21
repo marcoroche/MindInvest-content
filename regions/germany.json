@@ -1,0 +1,88 @@
+{
+  "region": "DE",
+  "name": "Allemagne",
+  "currency": "EUR",
+  "status": "stable",
+  "schemaVersion": 1,
+  "savingsWrappers": [],
+  "feeCapRules": {
+    "type": "none"
+  },
+  "etfCatalogs": [
+    "xetra_ishares"
+  ],
+  "banks": [
+    {
+      "id": "trade_republic_de",
+      "name": "Trade Republic",
+      "minFee": 0,
+      "maxFeeCapPercent": null,
+      "tiers": [
+        {
+          "maxAmount": null,
+          "fixedFee": 1,
+          "percentageFee": 0
+        }
+      ],
+      "note": "1 € par ordre ; plans d'investissement automatiques (Sparpläne) gratuits. Tarifs indicatifs."
+    },
+    {
+      "id": "scalable_capital_de",
+      "name": "Scalable Capital",
+      "minFee": 0,
+      "maxFeeCapPercent": null,
+      "tiers": [
+        {
+          "maxAmount": null,
+          "fixedFee": 0.99,
+          "percentageFee": 0
+        }
+      ],
+      "note": "0,99 € par ordre (Free Broker) ; ETF-Sparpläne gratuits. Tarifs indicatifs."
+    },
+    {
+      "id": "ing_direktdepot",
+      "name": "ING — DirektDepot",
+      "minFee": 4.9,
+      "maxFeeCapPercent": null,
+      "maxFeeCapAmount": 69.9,
+      "tiers": [
+        {
+          "maxAmount": null,
+          "fixedFee": 0,
+          "percentageFee": 0.0025
+        }
+      ],
+      "note": "0,25 % par ordre, min 4,90 €, max 69,90 €. Tarifs indicatifs."
+    },
+    {
+      "id": "flatex_de",
+      "name": "flatex",
+      "minFee": 0,
+      "maxFeeCapPercent": null,
+      "tiers": [
+        {
+          "maxAmount": null,
+          "fixedFee": 5.9,
+          "percentageFee": 0
+        }
+      ],
+      "note": "Tarif de base par ordre en Bourse (Xetra / gettex). Tarifs indicatifs."
+    },
+    {
+      "id": "consorsbank",
+      "name": "Consorsbank",
+      "minFee": 4.9,
+      "maxFeeCapPercent": null,
+      "maxFeeCapAmount": 69.9,
+      "tiers": [
+        {
+          "maxAmount": null,
+          "fixedFee": 0,
+          "percentageFee": 0.0025
+        }
+      ],
+      "note": "0,25 % par ordre, min 4,90 €, max 69,90 € (Aktiendepot). Tarifs indicatifs."
+    }
+  ]
+}

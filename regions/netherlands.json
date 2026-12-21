@@ -1,0 +1,56 @@
+{
+  "region": "NL",
+  "name": "Pays-Bas",
+  "currency": "EUR",
+  "status": "stable",
+  "schemaVersion": 1,
+  "savingsWrappers": [],
+  "feeCapRules": {
+    "type": "none"
+  },
+  "etfCatalogs": [],
+  "banks": [
+    {
+      "id": "degiro",
+      "name": "DEGIRO",
+      "minFee": 0,
+      "maxFeeCapPercent": null,
+      "tiers": [
+        {
+          "maxAmount": null,
+          "fixedFee": 1,
+          "percentageFee": 0
+        }
+      ],
+      "note": "1 € par ordre ; sélection d'ETF « core » sans commission. Tarifs indicatifs."
+    },
+    {
+      "id": "bux",
+      "name": "BUX",
+      "minFee": 0,
+      "maxFeeCapPercent": null,
+      "tiers": [
+        {
+          "maxAmount": null,
+          "fixedFee": 2,
+          "percentageFee": 0
+        }
+      ],
+      "note": "2 € par ordre (jusqu'à une certaine capitalisation). Tarifs indicatifs — vérifiez la grille officielle."
+    },
+    {
+      "id": "abn_amro",
+      "name": "ABN AMRO",
+      "minFee": 0,
+      "maxFeeCapPercent": null,
+      "tiers": [
+        {
+          "maxAmount": null,
+          "fixedFee": 7.5,
+          "percentageFee": 0
+        }
+      ],
+      "note": "7,50 € par ordre en bourse européenne. Tarifs indicatifs — vérifiez la grille officielle."
+    }
+  ]
+}
